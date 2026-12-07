@@ -1,4 +1,6 @@
 
+
+
 /* =========================
    LOGIN
 ========================= */
@@ -31,7 +33,7 @@ document
     */
 
     if (
-        username === "Ajay" &&
+        username === "Ajay Girwal" &&
         password === "12345"
     ) {
 
@@ -130,7 +132,7 @@ document
 
     let score = 0;
 
-    let totalQuestions = 30;
+    let totalQuestions = 5;
 
 
     for (
@@ -177,9 +179,7 @@ document
 
         "Percentage: " +
         percentage +
-        "%" +
-        "<br><br>" +
-        (percentage >= 50 ? "✅ Pass" : "❌ Fail");
+        "%";
 
 
 });
@@ -217,39 +217,3 @@ function logout() {
     .innerHTML = "";
 
 }
-
-
-/* =========================
-   LIGHT / DARK MODE
-========================= */
-
-let modeBtn = document.querySelector("#mode");
-let body = document.querySelector("body");
-
-let currMode = "light";
-
-body.classList.add("light");
-
-modeBtn.addEventListener("click", () => {
-
-    if (currMode === "light") {
-
-        currMode = "dark";
-
-        body.classList.add("dark");
-        body.classList.remove("light");
-
-        modeBtn.innerHTML = "☀️ Light Mode";
-
-    } else {
-
-        currMode = "light";
-
-        body.classList.add("light");
-        body.classList.remove("dark");
-
-        modeBtn.innerHTML = "🌙 Dark Mode";
-    }
-
-    console.log(currMode);
-});

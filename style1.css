@@ -1,19 +1,78 @@
-
-/* =========================
-   COMMON CSS
-========================= */
-
-* {
-    box-sizing: border-box;
-}
-
-body {
-    margin: 0;
+    *{
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        
+    }
+    body{
+       margin: 0;
     font-family: Arial, Verdana, sans-serif;
-    background: blue;
+    background:lightblue;
     min-height: 100vh;
-}
+       
+    }
+    .header-1{
+        width: 100%;
+        background-color: aqua;
+        padding: 30px;
+        font-family: Arial, Helvetica, sans-serif;
+        font-size: 25px;
+        text-align: center;
+        color: blue;
+        
+        
 
+    }
+    .heading-1{
+    text-align: center;
+    background-color: black;
+    padding: 10px;
+    
+    }
+    .heading-1 a{
+        padding: 10px 20px;
+        text-decoration: none;
+        color: white;
+        
+     
+
+    }
+   nav a:hover{
+    color: aqua;
+    background-color: brown;
+     
+   }
+
+  .search-1{
+text-align: center;
+  }
+.search-2{
+    padding: 5px;
+    width: 400px;
+    text-align: center;
+}
+.btn-1{
+    background-color: green;
+    padding: 5px 30px;
+    margin: 0px;
+    border-radius: 15px;
+    color: white;
+    text-shadow: 0cqmax;
+    font-size: 15px;
+    }
+    .btn-1:hover{
+        color: red;
+    }
+     span{
+         color: red;
+         background-color: yellowgreen;
+         padding: 15px 50px;
+         border-radius: 30px;
+         margin-right: 80px;
+    }
+  .special{
+    text-align: center;
+  }
 .page {
     display: none;
 }
@@ -302,22 +361,3 @@ footer {
     cursor: pointer;
     float: right;
 }
-
-
-        body.light {
-            color: black;
-        }
-
-        body.dark {
-            background: #111;
-            color: white;
-        }
-
-        body.dark .login-box,
-        body.dark .container,
-        body.dark .test-box,
-        body.dark .question,
-        body.dark .option,
-        body.dark fieldset {
-            color: black;
-        }
